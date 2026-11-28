@@ -48,6 +48,12 @@ Reading payload:
 
 Configure the base URL in Settings (default `http://192.168.1.100:5000`).
 
+## ESP32 firmware
+
+The Arduino sketch is in [hardware/agrisense_esp32/agrisense_esp32.ino](hardware/agrisense_esp32/agrisense_esp32.ino). It reads two soil sensors and a DHT22, displays readings on an I2C LCD, and includes optional automatic pump control.
+
+Pump control is disabled by default with `ENABLE_PUMP_CONTROL` set to `0`. Calibrate the soil thresholds and verify sensor wiring and relay operation before enabling it.
+
 ## Architecture
 
 ```
